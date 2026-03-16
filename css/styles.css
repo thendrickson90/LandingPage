@@ -1,19 +1,125 @@
+* {
+font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+}
+
 .header {
     display: flex;
     background-color: #1F2937;
-    height: 100px;
+    height: 50px;
 }
 
 .header1 {
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
   font-weight: 900;
   font-size: 24px;
   font-style: normal;
   font-variation-settings: "wdth" 100;
   color: #f9faf8;
+  display: flex;
+  margin-left: 250px;
+  align-items: center;
+  flex: 1;
 }
 
 .header2 {
     color: #E5E7EB;
+    flex: 1;
+    margin-left: -200px;
+}
+
+.section1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    height: 400px;
+    margin-top: -21px;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.left1 {
+    flex: 1;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.left1main {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+    flex-wrap: wrap;
+    margin-left: 250px;
+}
+
+.left1sub {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin-left: 250px;
+}
+
+.right1 {
+    flex: 1;
+}
+
+.right1box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    color: #E5E7EB;
+    width: 500px;
+    height: 200px;
+}
+
+.left1but {
+    margin-left: 250px;
+    margin-top: 10px;
+    background-color: #3882f6;
+    color: #f9faf8;
+    padding: 5px 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 8px;
+}
+
+.top2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+    margin: 30px 0px;
+}
+
+.bottom2 {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 0% 25%;
+}
+
+.b2image {
+    border-color: #3882f6;
+    border-style: solid;
+    border-radius: 12px;
+    padding: 70px 40px;
+    border-width: 3px;
+}
+
+.b2sub {
+    text-align: center;
+}
+
+.section2 {
+    height: 400px;
 }
